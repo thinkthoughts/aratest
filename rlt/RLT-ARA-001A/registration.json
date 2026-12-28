@@ -1,0 +1,158 @@
+{
+  "id": "RLT-ARA-001A",
+  "registered": "2026-12-28",
+  "state": "REGISTERED",
+  "developer": "NOT_RUN",
+  "independent_acceptance": "NOT_RUN",
+  "upstream": {
+    "repository": "ARA-Labs/aratest",
+    "fork": "thinkthoughts/aratest",
+    "commit": "ddec47fcfe3257cd0ffed10088cc2c015babf632",
+    "version": "0.1.4"
+  },
+  "paper": {
+    "arxiv": "2610.30495v2",
+    "date": "2026-12-22",
+    "pdf_sha256": null,
+    "hash_required": "A01"
+  },
+  "supporting_forks": [
+    {
+      "repository": "thinkthoughts/Agent-Native-Research-Artifact",
+      "commit": "e52a925e9d03b4ada3008653e72f99b04116fca2"
+    },
+    {
+      "repository": "thinkthoughts/ara-cli",
+      "commit": "197671e24bd0839aff62e1ba145265e09cc1ec3c"
+    }
+  ],
+  "inspected_git_blobs": [
+    {
+      "path": "VERSION",
+      "git_blob_sha": "845639eef26c0e95586203ae78369f67552ccb17"
+    },
+    {
+      "path": "pyproject.toml",
+      "git_blob_sha": "3a2f54b1ddef2ebdd2f32ff3baeb064432bca0a2"
+    },
+    {
+      "path": "docs/guide/relations.md",
+      "git_blob_sha": "edf189ff4c1e050110760eb435e58eb5438bdb9d"
+    },
+    {
+      "path": "docs/concepts.md",
+      "git_blob_sha": "8c4f8406b7614c143feb6cbdaab1eb60d60d7312"
+    },
+    {
+      "path": "docs/cli.md",
+      "git_blob_sha": "f4ca7e474a86e6e6ac9554f9fc07b8a7e1877110"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "git_blob_sha": "71d57c08f66710b31e02d11d1ea6c7d90eb4d7db"
+    },
+    {
+      "path": "docs/guide/spec-file.md",
+      "git_blob_sha": "a89329ff44b2f37a2206191174d05b9e493528fa"
+    },
+    {
+      "path": "docs/guide/claims-file.md",
+      "git_blob_sha": "baacc772c044c787746d66a4bd24b3230c1a877e"
+    },
+    {
+      "path": "docs/guide/numeric-constraints.md",
+      "git_blob_sha": "7e5235030dd4d1e467ad3b764dc47d5966d3c593"
+    },
+    {
+      "path": "docs/guide/reference-agreement.md",
+      "git_blob_sha": "c89faeeef2f4f08fcfea4309ffa0bf8c1bb7bd93"
+    }
+  ],
+  "full_source_manifest": "A01_REQUIRED_NOT_YET_GENERATED",
+  "catalog": {
+    "recorded": [
+      "consistency",
+      "comparative",
+      "compound_consistency",
+      "best_baseline_consistency",
+      "numeric_constraint",
+      "reported_count"
+    ],
+    "saved_output": [
+      "reference_agreement"
+    ],
+    "experiment_inventory_only": [
+      "invariant",
+      "monotonic",
+      "threshold",
+      "differential",
+      "equivalence"
+    ],
+    "families_inventory_only": [
+      "config_substitution",
+      "null_calibration",
+      "order_permutation",
+      "seed_resampling"
+    ]
+  },
+  "paper_reported": {
+    "artifacts": 33,
+    "claims": 243,
+    "bound": 54,
+    "unbound": 189,
+    "holds": 31,
+    "violated": 8,
+    "inconclusive": 15,
+    "source_confirmed_by_paper": 2,
+    "compilation_errors": 3,
+    "disputed": 2,
+    "precision_false_positive": 1,
+    "fast_headline_claims": 44,
+    "fast_bound": 9,
+    "fast_decided": 3,
+    "schema_drift_edits": 208,
+    "offline_replay_packets": 508,
+    "offline_replay_records": 3382
+  },
+  "stages": {
+    "A01": "NOT_RUN",
+    "A02": "NOT_RUN",
+    "A03": "NOT_RUN",
+    "A04": "NOT_RUN",
+    "A05": "NOT_RUN",
+    "A06": "NOT_RUN",
+    "A07": "NOT_RUN",
+    "A08": "NOT_RUN"
+  },
+  "controls": {
+    "correspondence_pairs": 12,
+    "semantic_boundary": 24,
+    "parser_gate": 12,
+    "reference_agreement": 6,
+    "witness_integrity": 12,
+    "generated_cases": 448,
+    "fold_cases_per_applicable_relation": 8,
+    "lean_obligations": 5,
+    "minimum_independent_holdout": 20
+  },
+  "paper_ledger": {
+    "mandatory_adjudication": [
+      "P02",
+      "P03",
+      "P04",
+      "P05"
+    ],
+    "provenance_inventory": [
+      "P01",
+      "P06",
+      "P07",
+      "P08"
+    ],
+    "deferred": [
+      "P09",
+      "P10"
+    ]
+  },
+  "execution_authorized": false,
+  "notes": "Registration.md is normative. Inspected blob SHA entries are Git object IDs, not SHA-256 and not a complete manifest. Full source, paper, fixtures and toolchain hashes due before execution."
+}
