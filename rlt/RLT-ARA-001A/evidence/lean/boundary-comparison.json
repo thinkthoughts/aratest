@@ -1,0 +1,65 @@
+[
+  {
+    "id": "N01",
+    "oracle": "holds",
+    "python": "holds",
+    "lean": "holds",
+    "pass": true
+  },
+  {
+    "id": "N02",
+    "oracle": "violated",
+    "python": "violated",
+    "lean": "violated",
+    "pass": true
+  },
+  {
+    "id": "N03",
+    "oracle": "inconclusive",
+    "python": "inconclusive",
+    "lean": "inconclusive",
+    "pass": true
+  },
+  {
+    "id": "N13",
+    "oracle": "holds",
+    "python": "holds",
+    "lean": "holds",
+    "pass": true
+  },
+  {
+    "id": "N14",
+    "oracle": "violated",
+    "python": "violated",
+    "lean": "violated",
+    "pass": true
+  },
+  {
+    "id": "N15",
+    "oracle": "holds",
+    "python": "holds",
+    "lean": "holds",
+    "pass": true
+  },
+  {
+    "id": "N16",
+    "oracle": "inconclusive",
+    "python": "inconclusive",
+    "lean": "inconclusive",
+    "pass": true
+  },
+  {
+    "id": "N17",
+    "oracle": "holds",
+    "python": "holds",
+    "lean": "holds",
+    "pass": true
+  },
+  {
+    "id": "N20",
+    "oracle": "violated",
+    "python": "violated",
+    "lean": "violated",
+    "pass": true
+  }
+]

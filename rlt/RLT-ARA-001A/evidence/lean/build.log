@@ -1,0 +1,12 @@
+'RLT.ARA.L01_difference' depends on axioms: [propext, Quot.sound]
+'RLT.ARA.L01_ratio' depends on axioms: [propext, Quot.sound]
+'RLT.ARA.L02_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RLT.ARA.L03_openBand' depends on axioms: [propext, Quot.sound]
+'RLT.ARA.L03_endpointAllowsTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RLT.ARA.L03_identity' does not depend on any axioms
+'RLT.ARA.completionBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RLT.ARA.L04_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RLT.ARA.L04_permutation' depends on axioms: [propext, Quot.sound]
+'RLT.ARA.L05_exhaustive' does not depend on any axioms
+'RLT.ARA.L05_counterexample' does not depend on any axioms
+'RLT.ARA.L05_sampleDoesNotProveTotal' depends on axioms: [propext]

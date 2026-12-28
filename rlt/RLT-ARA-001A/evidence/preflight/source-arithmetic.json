@@ -1,0 +1,115 @@
+{
+  "classification": "developer arithmetic corroboration; no direct author confirmation or artifact replay",
+  "sources": [
+    {
+      "name": "APT",
+      "url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/zhao24g/zhao24g.pdf",
+      "sha256": "79122944cc5561a88cb1eee3cf7ba1145fb584dd1a61ad069a66588ab5101b12"
+    },
+    {
+      "name": "Semantic SC",
+      "url": "https://arxiv.org/pdf/2410.07839v2",
+      "sha256": "320ca97673191a0f9204e4e0ac47e9f3a2dc5a7f9be468e5b668379d5a1323f7"
+    }
+  ],
+  "rows": [
+    {
+      "source": "APT",
+      "locator": "Table 2, p.7 and adjacent prose",
+      "model": "RoBERTa",
+      "baseline": "5128.3",
+      "candidate": "592.1",
+      "reported": "8.4",
+      "point": "51283/5921",
+      "interval": [
+        "102565/11843",
+        "34189/3947"
+      ],
+      "decimal": [
+        8.66039010385882,
+        8.66202178870028
+      ],
+      "rounding_band_disjoint": true
+    },
+    {
+      "source": "APT",
+      "locator": "Table 2, p.7 and adjacent prose",
+      "model": "T5",
+      "baseline": "4523.5",
+      "candidate": "484.7",
+      "reported": "8.2",
+      "point": "45235/4847",
+      "interval": [
+        "90469/9695",
+        "30157/3231"
+      ],
+      "decimal": [
+        9.331511088189789,
+        9.333642835035592
+      ],
+      "rounding_band_disjoint": true
+    },
+    {
+      "source": "Semantic SC",
+      "locator": "Table 1 and \u00a75.1",
+      "dataset": "AQuA-RAT",
+      "candidate": [
+        "24.60",
+        "29.00",
+        "68.00",
+        "46.06",
+        "82.68"
+      ],
+      "baseline": [
+        "24.80",
+        "25.60",
+        "59.40",
+        "45.28",
+        "83.07"
+      ],
+      "reported": "3.14",
+      "point": "1219/500",
+      "decimal_point": 2.438,
+      "interval": [
+        "607/250",
+        "306/125"
+      ],
+      "decimal": [
+        2.428,
+        2.448
+      ],
+      "rounding_band_disjoint": true
+    },
+    {
+      "source": "Semantic SC",
+      "locator": "Table 1 and \u00a75.1",
+      "dataset": "SVAMP",
+      "candidate": [
+        "47.40",
+        "69.80",
+        "81.00",
+        "74.67",
+        "89.60"
+      ],
+      "baseline": [
+        "46.50",
+        "68.50",
+        "79.80",
+        "73.33",
+        "89.80"
+      ],
+      "reported": "0.97",
+      "point": "227/250",
+      "decimal_point": 0.908,
+      "interval": [
+        "449/500",
+        "459/500"
+      ],
+      "decimal": [
+        0.898,
+        0.918
+      ],
+      "rounding_band_disjoint": true
+    }
+  ]
+}

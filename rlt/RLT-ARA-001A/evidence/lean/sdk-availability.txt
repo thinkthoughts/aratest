@@ -1,0 +1,8 @@
+lean: unavailable on PATH
+lake: unavailable on PATH
+oxilean-verify: unavailable on PATH
+nanoda: unavailable on PATH
+nanoda-perdecl: unavailable on PATH
+rlt-sdk: unavailable on PATH
+/home/agent/.local/share/rlt-sdk-dev3 absent
+/home/agent/.local/share/rlt-backends absent

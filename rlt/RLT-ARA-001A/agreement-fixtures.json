@@ -1,0 +1,632 @@
+[
+  {
+    "id": "E01",
+    "inputs": [
+      101,
+      102
+    ],
+    "variant": "equal",
+    "expected": "holds"
+  },
+  {
+    "id": "E02",
+    "inputs": [
+      102,
+      103
+    ],
+    "variant": "different",
+    "expected": "violated"
+  },
+  {
+    "id": "E03",
+    "inputs": [
+      103,
+      104
+    ],
+    "variant": "sampled",
+    "expected": "inconclusive"
+  },
+  {
+    "id": "E04",
+    "inputs": [
+      104,
+      105
+    ],
+    "variant": "missing",
+    "expected": "inconclusive"
+  },
+  {
+    "id": "E05",
+    "inputs": [
+      105,
+      106
+    ],
+    "variant": "conflict",
+    "expected": "inconclusive"
+  },
+  {
+    "id": "E06",
+    "inputs": [
+      106,
+      107
+    ],
+    "variant": "incomplete",
+    "expected": "no_verdict"
+  },
+  {
+    "id": "agreement-00",
+    "inputs": [
+      200,
+      201
+    ],
+    "variant": "equal",
+    "expected": "holds"
+  },
+  {
+    "id": "agreement-01",
+    "inputs": [
+      203,
+      204
+    ],
+    "variant": "different",
+    "expected": "violated"
+  },
+  {
+    "id": "agreement-02",
+    "inputs": [
+      206,
+      207
+    ],
+    "variant": "sampled",
+    "expected": "inconclusive"
+  },
+  {
+    "id": "agreement-03",
+    "inputs": [
+      209,
+      210
+    ],
+    "variant": "missing",
+    "expected": "inconclusive"
+  },
+  {
+    "id": "agreement-04",
+    "inputs": [
+      212,
+      213
+    ],
+    "variant": "equal",
+    "expected": "holds"
+  },
+  {
+    "id": "agreement-05",
+    "inputs": [
+      215,
+      216
+    ],
+    "variant": "different",
+    "expected": "violated"
+  },
+  {
+    "id": "agreement-06",
+    "inputs": [
+      218,
+      219
+    ],
+    "variant": "sampled",
+    "expected": "inconclusive"
+  },
+  {
+    "id": "agreement-07",
+    "inputs": [
+      221,
+      222
+    ],
+    "variant": "missing",
+    "expected": "inconclusive"
+  },
+  {
+    "id": "agreement-08",
+    "inputs": [
+      224,
+      225
+    ],
+    "variant": "equal",
+    "expected": "holds"
+  },
+  {
+    "id": "agreement-09",
+    "inputs": [
+      227,
+      228
+    ],
+    "variant": "different",
+    "expected": "violated"
+  },
+  {
+    "id": "agreement-10",
+    "inputs": [
+      230,
+      231
+    ],
+    "variant": "sampled",
+    "expected": "inconclusive"
+  },
+  {
+    "id": "agreement-11",
+    "inputs": [
+      233,
+      234
+    ],
+    "variant": "missing",
+    "expected": "inconclusive"
+  },
+  {
+    "id": "agreement-12",
+    "inputs": [
+      236,
+      237
+    ],
+    "variant": "equal",
+    "expected": "holds"
+  },
+  {
+    "id": "agreement-13",
+    "inputs": [
+      239,
+      240
+    ],
+    "variant": "different",
+    "expected": "violated"
+  },
+  {
+    "id": "agreement-14",
+    "inputs": [
+      242,
+      243
+    ],
+    "variant": "sampled",
+    "expected": "inconclusive"
+  },
+  {
+    "id": "agreement-15",
+    "inputs": [
+      245,
+      246
+    ],
+    "variant": "missing",
+    "expected": "inconclusive"
+  },
+  {
+    "id": "agreement-16",
+    "inputs": [
+      248,
+      249
+    ],
+    "variant": "equal",
+    "expected": "holds"
+  },
+  {
+    "id": "agreement-17",
+    "inputs": [
+      251,
+      252
+    ],
+    "variant": "different",
+    "expected": "violated"
+  },
+  {
+    "id": "agreement-18",
+    "inputs": [
+      254,
+      255
+    ],
+    "variant": "sampled",
+    "expected": "inconclusive"
+  },
+  {
+    "id": "agreement-19",
+    "inputs": [
+      257,
+      258
+    ],
+    "variant": "missing",
+    "expected": "inconclusive"
+  },
+  {
+    "id": "agreement-20",
+    "inputs": [
+      260,
+      261
+    ],
+    "variant": "equal",
+    "expected": "holds"
+  },
+  {
+    "id": "agreement-21",
+    "inputs": [
+      263,
+      264
+    ],
+    "variant": "different",
+    "expected": "violated"
+  },
+  {
+    "id": "agreement-22",
+    "inputs": [
+      266,
+      267
+    ],
+    "variant": "sampled",
+    "expected": "inconclusive"
+  },
+  {
+    "id": "agreement-23",
+    "inputs": [
+      269,
+      270
+    ],
+    "variant": "missing",
+    "expected": "inconclusive"
+  },
+  {
+    "id": "agreement-24",
+    "inputs": [
+      272,
+      273
+    ],
+    "variant": "equal",
+    "expected": "holds"
+  },
+  {
+    "id": "agreement-25",
+    "inputs": [
+      275,
+      276
+    ],
+    "variant": "different",
+    "expected": "violated"
+  },
+  {
+    "id": "agreement-26",
+    "inputs": [
+      278,
+      279
+    ],
+    "variant": "sampled",
+    "expected": "inconclusive"
+  },
+  {
+    "id": "agreement-27",
+    "inputs": [
+      281,
+      282
+    ],
+    "variant": "missing",
+    "expected": "inconclusive"
+  },
+  {
+    "id": "agreement-28",
+    "inputs": [
+      284,
+      285
+    ],
+    "variant": "equal",
+    "expected": "holds"
+  },
+  {
+    "id": "agreement-29",
+    "inputs": [
+      287,
+      288
+    ],
+    "variant": "different",
+    "expected": "violated"
+  },
+  {
+    "id": "agreement-30",
+    "inputs": [
+      290,
+      291
+    ],
+    "variant": "sampled",
+    "expected": "inconclusive"
+  },
+  {
+    "id": "agreement-31",
+    "inputs": [
+      293,
+      294
+    ],
+    "variant": "missing",
+    "expected": "inconclusive"
+  },
+  {
+    "id": "agreement-32",
+    "inputs": [
+      296,
+      297
+    ],
+    "variant": "equal",
+    "expected": "holds"
+  },
+  {
+    "id": "agreement-33",
+    "inputs": [
+      299,
+      300
+    ],
+    "variant": "different",
+    "expected": "violated"
+  },
+  {
+    "id": "agreement-34",
+    "inputs": [
+      302,
+      303
+    ],
+    "variant": "sampled",
+    "expected": "inconclusive"
+  },
+  {
+    "id": "agreement-35",
+    "inputs": [
+      305,
+      306
+    ],
+    "variant": "missing",
+    "expected": "inconclusive"
+  },
+  {
+    "id": "agreement-36",
+    "inputs": [
+      308,
+      309
+    ],
+    "variant": "equal",
+    "expected": "holds"
+  },
+  {
+    "id": "agreement-37",
+    "inputs": [
+      311,
+      312
+    ],
+    "variant": "different",
+    "expected": "violated"
+  },
+  {
+    "id": "agreement-38",
+    "inputs": [
+      314,
+      315
+    ],
+    "variant": "sampled",
+    "expected": "inconclusive"
+  },
+  {
+    "id": "agreement-39",
+    "inputs": [
+      317,
+      318
+    ],
+    "variant": "missing",
+    "expected": "inconclusive"
+  },
+  {
+    "id": "agreement-40",
+    "inputs": [
+      320,
+      321
+    ],
+    "variant": "equal",
+    "expected": "holds"
+  },
+  {
+    "id": "agreement-41",
+    "inputs": [
+      323,
+      324
+    ],
+    "variant": "different",
+    "expected": "violated"
+  },
+  {
+    "id": "agreement-42",
+    "inputs": [
+      326,
+      327
+    ],
+    "variant": "sampled",
+    "expected": "inconclusive"
+  },
+  {
+    "id": "agreement-43",
+    "inputs": [
+      329,
+      330
+    ],
+    "variant": "missing",
+    "expected": "inconclusive"
+  },
+  {
+    "id": "agreement-44",
+    "inputs": [
+      332,
+      333
+    ],
+    "variant": "equal",
+    "expected": "holds"
+  },
+  {
+    "id": "agreement-45",
+    "inputs": [
+      335,
+      336
+    ],
+    "variant": "different",
+    "expected": "violated"
+  },
+  {
+    "id": "agreement-46",
+    "inputs": [
+      338,
+      339
+    ],
+    "variant": "sampled",
+    "expected": "inconclusive"
+  },
+  {
+    "id": "agreement-47",
+    "inputs": [
+      341,
+      342
+    ],
+    "variant": "missing",
+    "expected": "inconclusive"
+  },
+  {
+    "id": "agreement-48",
+    "inputs": [
+      344,
+      345
+    ],
+    "variant": "equal",
+    "expected": "holds"
+  },
+  {
+    "id": "agreement-49",
+    "inputs": [
+      347,
+      348
+    ],
+    "variant": "different",
+    "expected": "violated"
+  },
+  {
+    "id": "agreement-50",
+    "inputs": [
+      350,
+      351
+    ],
+    "variant": "sampled",
+    "expected": "inconclusive"
+  },
+  {
+    "id": "agreement-51",
+    "inputs": [
+      353,
+      354
+    ],
+    "variant": "missing",
+    "expected": "inconclusive"
+  },
+  {
+    "id": "agreement-52",
+    "inputs": [
+      356,
+      357
+    ],
+    "variant": "equal",
+    "expected": "holds"
+  },
+  {
+    "id": "agreement-53",
+    "inputs": [
+      359,
+      360
+    ],
+    "variant": "different",
+    "expected": "violated"
+  },
+  {
+    "id": "agreement-54",
+    "inputs": [
+      362,
+      363
+    ],
+    "variant": "sampled",
+    "expected": "inconclusive"
+  },
+  {
+    "id": "agreement-55",
+    "inputs": [
+      365,
+      366
+    ],
+    "variant": "missing",
+    "expected": "inconclusive"
+  },
+  {
+    "id": "agreement-56",
+    "inputs": [
+      368,
+      369
+    ],
+    "variant": "equal",
+    "expected": "holds"
+  },
+  {
+    "id": "agreement-57",
+    "inputs": [
+      371,
+      372
+    ],
+    "variant": "different",
+    "expected": "violated"
+  },
+  {
+    "id": "agreement-58",
+    "inputs": [
+      374,
+      375
+    ],
+    "variant": "sampled",
+    "expected": "inconclusive"
+  },
+  {
+    "id": "agreement-59",
+    "inputs": [
+      377,
+      378
+    ],
+    "variant": "missing",
+    "expected": "inconclusive"
+  },
+  {
+    "id": "agreement-60",
+    "inputs": [
+      380,
+      381
+    ],
+    "variant": "equal",
+    "expected": "holds"
+  },
+  {
+    "id": "agreement-61",
+    "inputs": [
+      383,
+      384
+    ],
+    "variant": "different",
+    "expected": "violated"
+  },
+  {
+    "id": "agreement-62",
+    "inputs": [
+      386,
+      387
+    ],
+    "variant": "sampled",
+    "expected": "inconclusive"
+  },
+  {
+    "id": "agreement-63",
+    "inputs": [
+      389,
+      390
+    ],
+    "variant": "missing",
+    "expected": "inconclusive"
+  }
+]

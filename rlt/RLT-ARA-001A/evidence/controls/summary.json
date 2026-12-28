@@ -1,0 +1,26 @@
+{
+  "consistency": {
+    "PASS": 64
+  },
+  "comparative": {
+    "PASS": 64
+  },
+  "compound_consistency": {
+    "PASS": 64
+  },
+  "best_baseline_consistency": {
+    "PASS": 64
+  },
+  "numeric_constraint": {
+    "PASS": 64
+  },
+  "reported_count": {
+    "PASS": 64
+  },
+  "boundary": {
+    "PASS": 24
+  },
+  "parser_gate": {
+    "PASS": 13
+  }
+}

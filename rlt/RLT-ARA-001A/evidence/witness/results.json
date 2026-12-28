@@ -1,0 +1,79 @@
+[
+  {
+    "id": "W01",
+    "pass": true,
+    "native": "matched"
+  },
+  {
+    "id": "W02",
+    "pass": true,
+    "native": "matched"
+  },
+  {
+    "id": "W03",
+    "pass": true,
+    "interval": [
+      "-41/10",
+      "-39/10"
+    ],
+    "raw": [
+      "2.0",
+      "6.0"
+    ],
+    "witness": "A"
+  },
+  {
+    "id": "W04",
+    "pass": true,
+    "native": "drift",
+    "manifest_refused": true
+  },
+  {
+    "id": "W05",
+    "pass": true,
+    "native": "drift",
+    "manifest_refused": true
+  },
+  {
+    "id": "W06",
+    "pass": true,
+    "native": "refused",
+    "manifest_refused": true
+  },
+  {
+    "id": "W07",
+    "pass": true,
+    "native": "refused",
+    "manifest_refused": true
+  },
+  {
+    "id": "W08",
+    "pass": true,
+    "native": "refused",
+    "manifest_refused": true
+  },
+  {
+    "id": "W09",
+    "pass": true,
+    "native": "refused",
+    "manifest_refused": true
+  },
+  {
+    "id": "W10",
+    "pass": true,
+    "original_revision": "sha256:bcb042dcb646661d3eb589a356e4834ddef6bc00a31cfd2310f89dd7016f726d",
+    "changed_revision": "sha256:42cad78cda8462a602a043a36526c59f9e2c5d7c0097e24f2340f0d6b01a68c1",
+    "native": "matched"
+  },
+  {
+    "id": "W11",
+    "pass": true,
+    "native": "matched",
+    "manifest_refused": true
+  },
+  {
+    "id": "W12",
+    "pass": true,
+    "manifest_refused": true
+  }
+]
